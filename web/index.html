@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Xallor Email MCP</title>
+    <meta
+      name="description"
+      content="Xallor Email MCP — 用一套 MCP 工具管理 Gmail、Outlook 与 IMAP。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="mist mist-a"></div>
+      <div class="mist mist-b"></div>
+      <div class="grain"></div>
+    </div>
+
+    <header class="top">
+      <a class="mark" href="#top">Xallor</a>
+      <nav>
+        <a href="#install">安装</a>
+        <a href="#capabilities">能力</a>
+        <a
+          href="https://github.com/xallor-ai/email-mcp"
+          target="_blank"
+          rel="noreferrer"
+          >GitHub</a
+        >
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="brand">Xallor</p>
+          <h1>一套 MCP，管住所有邮箱。</h1>
+          <p class="lede">
+            让 AI agent 用统一工具读写 Gmail、Outlook、Microsoft 365 与 IMAP。
+          </p>
+          <div class="cta-row">
+            <a class="cta primary" href="#install">开始接入</a>
+            <a
+              class="cta ghost"
+              href="https://github.com/xallor-ai/email-mcp"
+              target="_blank"
+              rel="noreferrer"
+              >查看仓库</a
+            >
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg
+            class="signal-plane"
+            viewBox="0 0 960 640"
+            role="img"
+            focusable="false"
+          >
+            <defs>
+              <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d9efe6" />
+                <stop offset="55%" stop-color="#b7d7cf" />
+                <stop offset="100%" stop-color="#8fb8b0" />
+              </linearGradient>
+              <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#16332d" />
+                <stop offset="100%" stop-color="#0f2420" />
+              </linearGradient>
+            </defs>
+            <rect
+              class="plane"
+              x="40"
+              y="70"
+              width="880"
+              height="500"
+              rx="28"
+              fill="url(#panel)"
+            />
+            <path
+              class="fold"
+              d="M120 180h720v40H120zm0 90h520v28H120zm0 70h640v28H120zm0 70h460v28H120z"
+              fill="url(#ink)"
+              opacity="0.18"
+            />
+            <path
+              class="envelope"
+              d="M210 250l270 150 270-150v220H210V250z"
+              fill="none"
+              stroke="#16332d"
+              stroke-width="10"
+              stroke-linejoin="round"
+            />
+            <path
+              class="flap"
+              d="M210 250l270 150 270-150"
+              fill="none"
+              stroke="#0f6b5c"
+              stroke-width="10"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle class="pulse" cx="760" cy="180" r="18" fill="#0f6b5c" />
+          </svg>
+        </div>
+      </section>
+
+      <section id="capabilities" class="section">
+        <h2>给 agent 的邮箱工作面</h2>
+        <p class="section-lede">
+          同一个工具面覆盖读取、撰写、归档与文件夹管理，账号用邮箱地址区分。
+        </p>
+        <ul class="capability-list">
+          <li>
+            <strong>读与搜</strong>
+            <span>浏览收件箱、跨账号搜索、读取正文与附件。</span>
+          </li>
+          <li>
+            <strong>写与回</strong>
+            <span>Markdown 写信、回复线程、转发，先草稿后发送。</span>
+          </li>
+          <li>
+            <strong>整理</strong>
+            <span>归档、删除、移动、已读未读，以及文件夹增删改。</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="install" class="section install">
+        <h2>接入 Cursor / Claude</h2>
+        <p class="section-lede">把下面配置放进 MCP client，然后让 agent 添加邮箱账号。</p>
+        <pre><code>{
+  "mcpServers": {
+    "xallor-email": {
+      "command": "npx",
+      "args": ["-y", "github:xallor-ai/email-mcp"]
+    }
+  }
+}</code></pre>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>Xallor Email MCP · MIT</p>
+      <p class="attrib">
+        Incorporates code from Hypermail MCP by Mateo Tiedra (MIT).
+      </p>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

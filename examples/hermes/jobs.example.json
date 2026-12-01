@@ -1,0 +1,21 @@
+{
+  "jobs": [
+    {
+      "id": "example-xallor-new-email-poller",
+      "name": "xallor-new-email-poller",
+      "prompt": "Poll Xallor Email MCP for at most one new inbox email. The script is the job: it stays silent when no mail is found; if a new email is found, it stores the payload and spawns a Hermes agent to handle it according to the user's memory and policy. Do not recursively schedule jobs.",
+      "skills": [],
+      "script": "xallor_new_email_poller.py",
+      "no_agent": true,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 1,
+        "display": "every 1m"
+      },
+      "schedule_display": "every 1m",
+      "enabled": true,
+      "deliver": "origin",
+      "enabled_toolsets": ["terminal", "file"]
+    }
+  ]
+}

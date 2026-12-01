@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.mcp.json
+.pi/mcp.json
+.omp/mcp.json
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+.vitest-cache/
+~/.xallor-email-mcp/
+~/.xallor-email-mcp-dev/
+.data/
